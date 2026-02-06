@@ -1,0 +1,4 @@
+cmd.exe
+powershell.exe
+unknown.exe
+malware.exe
